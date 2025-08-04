@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AI Insights Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Custom Styles -->
+    <style>
+      body {
+        background-color: #f8f9fa;
+      }
+
+      .card-summary {
+        min-height: 120px;
+        color: white;
+      }
+
+      .bg-total {
+        background-color: #6c757d;
+      }
+
+      .bg-passed {
+        background-color: #198754;
+      }
+
+      .bg-failed {
+        background-color: #dc3545;
+      }
+
+      .bg-skipped {
+        background-color: #ffc107;
+        color: #212529;
+      }
+
+      .section-title {
+        font-size: 1.4rem;
+        font-weight: 600;
+        margin-top: 40px;
+        margin-bottom: 20px;
+      }
+
+      .card {
+        box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+      }
+
+      .chart-wrapper {
+        max-width: 600px;
+        margin: auto;
+      }
+      
+      .chart-wrapper-sm {
+ max-width: 100%;
+  height: 250px;  /* try 250px for good visibility */
+  padding: 10px;
+}
+
+      #aiSummary {
+        min-height: 120px;
+        background-color: #f1f3f5;
+        border-radius: 5px;
+        padding: 10px;
+      }
+    </style>
+  </head>
+
+  <body class="p-4">
+    <div class="container-fluid">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">AI Insights Test Report</h2>
+        <button class="btn btn-outline-secondary" onclick="window.print()">
+          🖨️ Print / Save as PDF
+        </button>
+      </div>
+
+      <!-- Summary Cards -->
+      <div class="row text-center mb-4">
+        <div class="col-md-3">
+          <div class="card card-summary bg-total">
+            <div class="card-body">
+              <h5>Total Tests</h5>
+              <h2 id="totalTests">0</h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card card-summary bg-passed">
+            <div class="card-body">
+              <h5>Passed</h5>
+              <h2 id="passedTests">0</h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card card-summary bg-failed">
+            <div class="card-body">
+              <h5>Failed</h5>
+              <h2 id="failedTests">0</h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card card-summary bg-skipped">
+            <div class="card-body">
+              <h5>Skipped</h5>
+              <h2 id="skippedTests">0</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Summary -->
+      <div class="section-title">🔍 AI Summary</div>
+      <div class="card mb-5">
+        <div class="card-body">
+          <button
+            id="generateSummaryBtn"
+            class="btn btn-sm btn-outline-primary mb-2"
+          >
+            ⚙️ Generate Summary
+          </button>
+          <!-- <pre id="aiSummary" class="mt-2">Loading...</pre> -->
+           <!-- <div id="aiSummary" class="mt-2">Loading...</div> -->
+          <div id="aiSummary" class="mt-2 border p-3 rounded bg-light"></div>
+
+
+        </div>
+      </div>
+
+      <!-- Error Clusters -->
+      <div class="section-title">⚠️ Error Clusters</div>
+      <div class="d-flex gap-3 mb-3">
+        <input type="text" class="form-control" id="searchError" placeholder="Search error message..." />
+        <select class="form-select" id="moduleFilter">
+          <option value="">All Modules</option>
+        </select>
+        <select class="form-select" id="allErrorsDropdown">
+          <option value="">All Errors</option>
+          <!-- Populated dynamically -->
+        </select>
+      </div>
+      <div class="table-responsive mb-5">
+        <table class="table table-bordered table-sm" id="errorTable">
+          <thead class="table-light">
+            <tr>
+              <th>Error Message</th>
+              <th>Module</th>
+              <th>Status</th>
+              <th>Test Case</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="errorTableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- Charts Section -->
+      <div class="section-title">📊 Test Result Trends</div>
+      <ul class="nav nav-tabs mb-3" id="chartTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link active"
+            id="trend-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#trend"
+            type="button"
+          >
+            Trends
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="flaky-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#flaky"
+            type="button"
+          >
+            Flaky Tests
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="module-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#module"
+            type="button"
+          >
+            Module Stability
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="trend">
+          <div class="row">
+            <div class="col-md-6">
+            <div class="chart-wrapper-sm">
+              <canvas id="barChart"></canvas>
+            </div>
+            </div>
+            <div class="col-md-6">
+            <div class="chart-wrapper-sm">
+              <canvas id="pieChart"></canvas>
+            </div>
+            </div>
+          </div>
+          <div class="row mt-4">
+            <div class="col-12">
+            <div class="chart-wrapper-sm">
+              <canvas id="lineChart"></canvas>
+            </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="flaky"></div>
+
+        <div class="tab-pane fade" id="module">
+          <div class="chart-wrapper mt-3">
+            <canvas id="moduleFailurePieChart" height="200"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flaky Tests Section (Below Charts, like in PDF) -->
+      <div class="section-title mt-5">🔁 Flaky Tests</div>
+      <div class="table-responsive">
+        <table class="table table-sm table-striped">
+          <thead>
+            <tr>
+              <th>Test Name</th>
+              <th>Times Passed</th>
+              <th>Times Failed</th>
+              <th>Flakiness Score</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="flakyTableBodyStandalone"></tbody>
+        </table>
+      </div>
+
+      <hr class="my-5" />
+
+      <footer class="text-center text-muted">
+        © 2025 AI Insights Dashboard
+      </footer>
+    </div>
+
+    <!-- Load dashboard logic -->
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+  </body>
+</html>

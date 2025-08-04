@@ -1,0 +1,425 @@
+Run Information
+========================
+newvision.intelligent.test.scripter.engine : 1.0
+java.runtime.name    : OpenJDK Runtime Environment
+java.version         : 21.0.8
+java.home            : /usr/lib/jvm/java-21-openjdk-amd64
+os.name              : Linux
+os.arch              : amd64
+os.version           : 6.8.0-65-generic
+file.encoding        : UTF-8
+========================
+Run Started on Thu Jul 31 17:09:10 IST 2025
+Loading Browser Profile
+Loading RunManager
+Browser detected or not specified: Chrome
+[Scenario:TestScenario1] [TestCase: TestCase1] [Description: TestCase1] [Browser: Chrome] [BrowserVersion: Default] [Platform: any][ExistingBrowser: false]
+Browser detected or not specified: Chrome
+[Scenario:TestScenario1] [TestCase: TestCase2] [Description: TestCase2] [Browser: Chrome] [BrowserVersion: Default] [Platform: any][ExistingBrowser: false]
+Browser detected or not specified: Chrome
+[Scenario:TestScenario2] [TestCase: TestCase1] [Description: TestCase1] [Browser: Chrome] [BrowserVersion: Default] [Platform: any][ExistingBrowser: false]
+Browser detected or not specified: Chrome
+[Scenario:TestScenario2] [TestCase: TestCase2] [Description: TestCase2] [Browser: Chrome] [BrowserVersion: Default] [Platform: any][ExistingBrowser: false]
+----------------------------------------------------------
+[4] TestCases selected for execution from [//NewRelease/NewTestSet]
+----------------------------------------------------------
+Initializing Report
+ApiLink not available!!
+testset : NewTestSet
+Run Manager true
+Continue Execution true
+Running Iteration 1
+Launching Chrome
+Launching Local Driver
+brower name:--------Chrome
+setting name:--------com.newvision.assureit.datalib.settings.ProjectSettings@4e1a79a2
+getoption name:--------[]
+=========================================================
+
+Chrome launching with the following options/capabilities :
+Capabilities {browserName: chrome, goog:chromeOptions: {args: [--remote-allow-origins=*, --disable-notifications, --start-maximized], extensions: []}, platformName: any}
+
+=========================================================
+
+Running Iteration 1
+Launching Chrome
+Launching Local Driver
+brower name:--------Chrome
+setting name:--------com.newvision.assureit.datalib.settings.ProjectSettings@4e1a79a2
+getoption name:--------[]
+=========================================================
+
+Chrome launching with the following options/capabilities :
+Capabilities {browserName: chrome, goog:chromeOptions: {args: [--remote-allow-origins=*, --disable-notifications, --start-maximized], extensions: []}, platformName: any}
+
+=========================================================
+
+Running Iteration 1
+Launching Chrome
+Launching Local Driver
+brower name:--------Chrome
+setting name:--------com.newvision.assureit.datalib.settings.ProjectSettings@4e1a79a2
+getoption name:--------[]
+=========================================================
+
+Chrome launching with the following options/capabilities :
+Capabilities {browserName: chrome, goog:chromeOptions: {args: [--remote-allow-origins=*, --disable-notifications, --start-maximized], extensions: []}, platformName: any}
+
+=========================================================
+
+Running Iteration 1
+Launching Chrome
+Launching Local Driver
+brower name:--------Chrome
+setting name:--------com.newvision.assureit.datalib.settings.ProjectSettings@4e1a79a2
+getoption name:--------[]
+=========================================================
+
+Chrome launching with the following options/capabilities :
+Capabilities {browserName: chrome, goog:chromeOptions: {args: [--remote-allow-origins=*, --disable-notifications, --start-maximized], extensions: []}, platformName: any}
+
+=========================================================
+
+2025-07-31 17:09:11:07S +0530 [WARNING] org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch:Unable to find CDP implementation matching 138
+2025-07-31 17:09:11:07S +0530 [WARNING] org.openqa.selenium.chromium.ChromiumDriver lambda$new$5:Unable to find version of CDP to use for 138.0.7204.183. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.13.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2025-07-31 17:09:11:07S +0530 [WARNING] org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch:Unable to find CDP implementation matching 138
+2025-07-31 17:09:11:07S +0530 [WARNING] org.openqa.selenium.chromium.ChromiumDriver lambda$new$5:Unable to find version of CDP to use for 138.0.7204.183. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.13.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Launching Local Driver print:-ChromeDriver: chrome on linux (c723a285a9fe1943283b048e6e14b292)
+Chrome Launched
+Step:1   | Object: Browser | Action: Open | Input:*********  | Conditon:  | @31-Jul-2025 17:09:11.011
+Launching Local Driver print:-ChromeDriver: chrome on linux (4fa615c44df04176ff0122633ea29796)
+Chrome Launched
+Step:1   | Object: Browser | Action: Open | Input:*********  | Conditon:  | @31-Jul-2025 17:09:11.011
+2025-07-31 17:09:12:07S +0530 [WARNING] org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch:Unable to find CDP implementation matching 138
+2025-07-31 17:09:12:07S +0530 [WARNING] org.openqa.selenium.chromium.ChromiumDriver lambda$new$5:Unable to find version of CDP to use for 138.0.7204.183. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.13.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2025-07-31 17:09:12:07S +0530 [WARNING] org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch:Unable to find CDP implementation matching 138
+2025-07-31 17:09:12:07S +0530 [WARNING] org.openqa.selenium.chromium.ChromiumDriver lambda$new$5:Unable to find version of CDP to use for 138.0.7204.183. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.13.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Launching Local Driver print:-ChromeDriver: chrome on linux (51ae5d7eea346b87b36e7e1265146079)
+Chrome Launched
+Step:1   | Object: Browser | Action: Open | Input:*********  | Conditon:  | @31-Jul-2025 17:09:12.012
+Launching Local Driver print:-ChromeDriver: chrome on linux (11ce28538d9441dc5ad938f3ea1ad021)
+Chrome Launched
+Step:1   | Object: Browser | Action: Open | Input:*********  | Conditon:  | @31-Jul-2025 17:09:12.012
+[DONE]   | Opened Url: https://www.facebook.com/
+
+===================================================================================================
+
+Step:2   | Object: Email address or phone number | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:14.014
+Using @name [email], [DONE]   | Opened Url: https://www.google.com/
+
+===================================================================================================
+
+Step:2   | Object: Store | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:15.015
+Object 'Email address or phone number' Found in 108 ms
+Using @link_text [Store], Object 'Store' Found in 194 ms
+[DONE]   | Clicking on Email address or phone number
+
+===================================================================================================
+
+Step:3   | Object: Email address or phone number | Action: Set | Input:*********  | Conditon:  | @31-Jul-2025 17:09:15.015
+Using @name [email], Object 'Email address or phone number' Found in 68 ms
+[DONE]   | Entered Text 'tushar2rythm@ymail.com' on 'Email address or phone number'
+
+===================================================================================================
+
+Step:4   | Object: Password | Action: setEncrypted | Input:*********  | Conditon:  | @31-Jul-2025 17:09:16.016
+Using @name [pass], Object 'Password' Found in 110 ms
+[DONE]   | Entered Encrypted Text v3kLFwCq+h84TXrxBy/a5J5wnqVx3Ld+hNzswYUYAMg= on Password
+
+===================================================================================================
+
+Step:5   | Object: Log in | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:17.017
+Using @name [login], Object 'Log in' Found in 161 ms
+[DONE]   | Clicking on Log in
+
+===================================================================================================
+
+Step:6   | Object: Password | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:18.018
+[DONE]   | Opened Url: https://www.rediff.com/
+
+===================================================================================================
+
+Step:2   | Object: Money | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:19.019
+Object 'Money' Found in 133 ms
+[DONE]   | Clicking on Money
+
+===================================================================================================
+
+Step:3   | Object: Sign In | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:26.026
+Using @link_text [Sign In], Object 'Sign In' Found in 311 ms
+[DONE]   | Clicking on Store
+
+===================================================================================================
+
+Step:3   | Object: or enter email address | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:27.027
+Using @relative_xpath [(//button[@data-component-name='cta'])[2]], Object 'or enter email address' Found in 150 ms
+[DONE]   | Clicking on or enter email address
+
+===================================================================================================
+
+Step:4   | Object: Email address | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:28.028
+Using @name [crm-form-email], Object 'Email address' Found in 81 ms
+[DONE]   | Clicking on Email address
+
+===================================================================================================
+
+Step:5   | Object: Email address | Action: Set | Input:*********  | Conditon:  | @31-Jul-2025 17:09:28.028
+Using @name [crm-form-email], Object 'Email address' Found in 34 ms
+[DONE]   | Clicking on Sign In
+
+===================================================================================================
+
+Step:4   | Object: Email Address | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:29.029
+Using @name [email-id], Object 'Email Address' Found in 85 ms
+[DONE]   | Entered Text 'tushardutt.srivastava@gmail.com' on 'Email address'
+
+===================================================================================================
+
+Step:6   | Object: Submit | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:29.029
+Using @relative_xpath [(//button[@data-component-name='icon_button'])[3]], Object 'Submit' Found in 94 ms
+[DONE]   | Clicking on Email Address
+
+===================================================================================================
+
+Step:5   | Object: Email Address | Action: Set | Input:*********  | Conditon:  | @31-Jul-2025 17:09:30.030
+Using @name [email-id], [DONE]   | Clicking on Submit
+
+===================================================================================================
+
+Step:7   | Object: Buy | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:30.030
+Object 'Email Address' Found in 79 ms
+Object 'Buy' Found in 201 ms
+[DONE]   | Entered Text 'tushar' on 'Email Address'
+
+===================================================================================================
+
+Step:6   | Object: passwd | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:30.030
+Using @name [passwd], Object 'passwd' Found in 59 ms
+[DONE]   | Clicking on passwd
+
+===================================================================================================
+
+Step:7   | Object: passwd | Action: setEncrypted | Input:*********  | Conditon:  | @31-Jul-2025 17:09:30.030
+Using @name [passwd], Object 'passwd' Found in 73 ms
+[DONE]   | Entered Encrypted Text GeQJdpWofpc51WCfSEsKJw== on passwd
+
+===================================================================================================
+
+Step:8   | Object: remember | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:31.031
+Using @name [remember], Object 'remember' Found in 60 ms
+[DONE]   | Clicking on remember
+
+===================================================================================================
+
+Step:9   | Object: Submit | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:31.031
+[DONE]   | Clicking on Buy
+
+===================================================================================================
+
+Using @name [loginsubmit], Object 'Submit' Found in 93 ms
+
+---------------------------------------------------
+Testcase Name        : TestScenario1:TestCase1
+Executed Steps       : 7
+Passed Steps         : 7
+Failed Steps         : 0
+Time Taken           : 00:00:21
+-----------------------------------------------------
+
+Shutting Down Thread as there is no IE Browser to do SelectiveThreading
+[DONE]   | Clicking on Submit
+
+===================================================================================================
+
+Step:10  | Object: Enter Captcha | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:09:31.031
+2025-07-31 17:09:31:07S +0530 [SEVERE] com.newvision.assureit.engine.core.Task runIteration:Driver Chrome Closed / Could not be reached
+com.newvision.assureit.engine.execution.exception.DriverClosedException: Driver Chrome Closed / Could not be reached
+	at com.newvision.assureit.engine.drivers.SeleniumDriver.isAlive(SeleniumDriver.java:150)
+	at com.newvision.assureit.engine.core.CommandControl.canIFindElement(CommandControl.java:109)
+	at com.newvision.assureit.engine.core.CommandControl.sync(CommandControl.java:98)
+	at com.newvision.assureit.engine.core.CommandControl.sync(CommandControl.java:184)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.executeStep(TestStepRunner.java:160)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.executeStep(TestStepRunner.java:147)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.run(TestStepRunner.java:66)
+	at com.newvision.assureit.engine.execution.run.TestCaseRunner.runStep(TestCaseRunner.java:397)
+	at com.newvision.assureit.engine.execution.run.TestCaseRunner.run(TestCaseRunner.java:348)
+	at com.newvision.assureit.engine.core.Task.runIteration(Task.java:127)
+	at com.newvision.assureit.engine.core.Task.run(Task.java:83)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[FAIL]   | Driver Chrome Closed / Could not be reached
+
+===================================================================================================
+
+
+---------------------------------------------------
+Testcase Name        : TestScenario2:TestCase2
+Executed Steps       : 10
+Passed Steps         : 9
+Failed Steps         : 1
+Time Taken           : 00:00:21
+-----------------------------------------------------
+
+Shutting Down Thread as there is no IE Browser to do SelectiveThreading
+Element could not be identified with [name] : [pass]
+Expected condition failed: waiting for presence of any elements located by By.name: pass (tried for 10 second(s) with 500 milliseconds interval)
+
+Element could not be identified with [id] : [pass]
+Expected condition failed: waiting for presence of any elements located by By.id: pass (tried for 10 second(s) with 500 milliseconds interval)
+
+Element could not be identified with [relative_xpath] : [//input[@placeholder='Password']]
+Expected condition failed: waiting for presence of any elements located by By.xpath: //input[@placeholder='Password'] (tried for 10 second(s) with 500 milliseconds interval)
+
+Element could not be identified with [xpath] : [/html/body/div/div/div/div/div[2]/div[2]/form/div/div[2]/div/div/input]
+Expected condition failed: waiting for presence of any elements located by By.xpath: /html/body/div/div/div/div/div[2]/div[2]/form/div/div[2]/div/div/input (tried for 10 second(s) with 500 milliseconds interval)
+
+Element could not be identified with [class] : [inputtext _55r1 inputtext _9npi _9ay4 inputtext _9npi]
+Expected condition failed: waiting for presence of any elements located by By.xpath: //*[@className='inputtext _55r1 inputtext _9npi _9ay4 inputtext _9npi'] (tried for 10 second(s) with 500 milliseconds interval)
+
+Element could not be identified with [css] : [#pass]
+Expected condition failed: waiting for presence of any elements located by By.cssSelector: #pass (tried for 10 second(s) with 500 milliseconds interval)
+
+Element could not be identified with [type] : [password]
+Expected condition failed: waiting for presence of any elements located by By.tagName: password (tried for 10 second(s) with 500 milliseconds interval)
+
+2025-07-31 17:10:34:07S +0530 [OFF ] com.newvision.assureit.engine.drivers.AutomationObject getElements:null
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.newvision.assureit.engine.drivers.AutomationObject$$Lambda/0x0000769abcacd640@8c96e44 (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-65-generic', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.183, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:38621}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38621/devtoo..., se:cdpVersion: 138.0.7204.183, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c723a285a9fe1943283b048e6e14b292
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+	at com.newvision.assureit.engine.drivers.AutomationObject.getElements(AutomationObject.java:331)
+	at com.newvision.assureit.engine.drivers.AutomationObject.getWElements(AutomationObject.java:282)
+	at com.newvision.assureit.engine.drivers.AutomationObject.findElements(AutomationObject.java:269)
+	at com.newvision.assureit.engine.drivers.AutomationObject.findElement(AutomationObject.java:145)
+	at com.newvision.assureit.engine.drivers.AutomationObject.findElement(AutomationObject.java:138)
+	at com.newvision.assureit.engine.core.CommandControl.sync(CommandControl.java:99)
+	at com.newvision.assureit.engine.core.CommandControl.sync(CommandControl.java:184)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.executeStep(TestStepRunner.java:160)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.executeStep(TestStepRunner.java:147)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.run(TestStepRunner.java:66)
+	at com.newvision.assureit.engine.execution.run.TestCaseRunner.runStep(TestCaseRunner.java:397)
+	at com.newvision.assureit.engine.execution.run.TestCaseRunner.run(TestCaseRunner.java:348)
+	at com.newvision.assureit.engine.core.Task.runIteration(Task.java:127)
+	at com.newvision.assureit.engine.core.Task.run(Task.java:83)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+Couldn't find Object 'Password' in stipulated Time 'PT10S' Seconds
+[FAIL]   | Seems Like the Element [Password] is Not Present/Found in the page Try Adding wait or heal it
+
+===================================================================================================
+
+2025-07-31 17:10:35:07S +0530 [SEVERE] com.newvision.assureit.engine.execution.run.TestCaseRunner onRuntimeException:Seems Like the Element [Password] is Not Present/Found in the page Try Adding wait or heal it
+com.newvision.assureit.engine.execution.exception.element.ElementException: Seems Like the Element [Password] is Not Present/Found in the page Try Adding wait or heal it
+	at com.newvision.assureit.engine.commands.General.elementDisplayed(General.java:57)
+	at com.newvision.assureit.engine.commands.General.elementEnabled(General.java:63)
+	at com.newvision.assureit.engine.commands.Basic.Click(Basic.java:94)
+	at com.newvision.assureit.engine.support.reflect.MethodExecutor.executeMethod(MethodExecutor.java:39)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.executeAction(TestStepRunner.java:165)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.executeStep(TestStepRunner.java:161)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.executeStep(TestStepRunner.java:147)
+	at com.newvision.assureit.engine.execution.run.TestStepRunner.run(TestStepRunner.java:66)
+	at com.newvision.assureit.engine.execution.run.TestCaseRunner.runStep(TestCaseRunner.java:397)
+	at com.newvision.assureit.engine.execution.run.TestCaseRunner.run(TestCaseRunner.java:348)
+	at com.newvision.assureit.engine.core.Task.runIteration(Task.java:127)
+	at com.newvision.assureit.engine.core.Task.run(Task.java:83)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+Step:7   | Object: Password | Action: setEncrypted | Input:*********  | Conditon:  | @31-Jul-2025 17:10:35.035
+Element could not be identified with [name] : [pass]
+Expected condition failed: waiting for presence of any elements located by By.name: pass (tried for 10 second(s) with 500 milliseconds interval)
+
+Element could not be identified with [id] : [pass]
+Expected condition failed: waiting for presence of any elements located by By.id: pass (tried for 10 second(s) with 500 milliseconds interval)
+
+Element could not be identified with [relative_xpath] : [//input[@placeholder='Password']]
+Expected condition failed: waiting for presence of any elements located by By.xpath: //input[@placeholder='Password'] (tried for 10 second(s) with 500 milliseconds interval)
+
+Using @xpath [/html/body/div/div/div/div/div[2]/div[2]/form/div/div[2]/div/div/input], Object 'Password' Found in 39725 ms
+[DONE]   | Entered Encrypted Text ahpR1R/Kmee4K3qBSzmIXU/SZwMV0Cy+L4ua2BnxQWQ= on Password
+
+===================================================================================================
+
+Step:8   | Object: Log in | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:11:15.015
+Using @name [login], Object 'Log in' Found in 33 ms
+[DONE]   | Clicking on Log in
+
+===================================================================================================
+
+2025-07-31 17:11:15:07S +0530 [WARNING] org.openqa.selenium.remote.http.WebSocket$Listener onError:Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+
+---------------------------------------------------
+Testcase Name        : TestScenario1:TestCase2
+Executed Steps       : 8
+Passed Steps         : 7
+Failed Steps         : 1
+Time Taken           : 00:02:05
+-----------------------------------------------------
+
+Shutting Down Thread as there is no IE Browser to do SelectiveThreading
+[DONE]   | Opened Url: https://www.yahoo.com/
+
+===================================================================================================
+
+Step:2   | Object: News | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:11:42.042
+Using @link_text [News], Object 'News' Found in 255 ms
+[DONE]   | Clicking on News
+
+===================================================================================================
+
+Step:3   | Object: Finance | Action: Click | Input:*********  | Conditon:  | @31-Jul-2025 17:12:00.000
+Using @link_text [Finance], Object 'Finance' Found in 242 ms
+[DONE]   | Clicking on Finance
+
+===================================================================================================
+
+Step:4   | Object: Finance | Action: assertElementPresent | Input:*********  | Conditon:  | @31-Jul-2025 17:12:07.007
+Using @link_text [Finance], Object 'Finance' Found in 500 ms
+[PASS]   | Element [Finance] is Present
+
+===================================================================================================
+
+
+---------------------------------------------------
+Testcase Name        : TestScenario2:TestCase1
+Executed Steps       : 4
+Passed Steps         : 4
+Failed Steps         : 0
+Time Taken           : 00:03:19
+-----------------------------------------------------
+
+Shutting Down Thread as there is no IE Browser to do SelectiveThreading
+Run Finished on Thu Jul 31 17:12:30 IST 2025
+-----------------------------------------------------
+ExecutionDate        : 31-Jul-2025 17-09-10
+Executed TestCases   : 4
+Passed TestCases     : 2
+Failed TestCases     : 2
+Time Taken           : 00:03:19
+ReportPath           : file:////home/tushar/Documents/projects/AssureIT/final_merged_code/phase2_assureit/Dist/release/Projects/TestNV/Results/TestExecution/NewRelease/NewTestSet/31-Jul-2025 17-09-10/summary.html
+-----------------------------------------------------

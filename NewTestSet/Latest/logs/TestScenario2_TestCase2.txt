@@ -1,0 +1,89 @@
+Run Information
+========================
+newvision.intelligent.test.scripter.engine :  1.0
+java.runtime.name                          :  OpenJDK Runtime Environment
+java.version                               :  21.0.8
+java.home                                  :  /usr/lib/jvm/java-21-openjdk-amd64
+os.name                                    :  Linux
+os.arch                                    :  amd64
+os.version                                 :  6.8.0-65-generic
+file.encoding                              :  UTF-8
+========================
+Run Started on Thu Jul 31 17:09:10 IST 2025
+
+Scenario         :  [TestScenario2]
+TestCase         :  [TestCase2]
+Browser          :  [Chrome]
+Browser Version  :  [Default]
+Platform         :  [Any]
+----------------------------------------------------------
+Initializing Report
+Running Iteration :  [Single]
+
+===================================================================================================
+
+Step:1  |  Object:Browser  |  Action:Open  |  Input: @https://www.rediff.com/  |  Condition:  | @31-Jul-2025 17:09:19.019
+[DONE]   | Opened Url: https://www.rediff.com/
+
+
+===================================================================================================
+
+Step:2  |  Object:Money  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:26.026
+[DONE]   | Clicking on Money
+
+
+===================================================================================================
+
+Step:3  |  Object:Sign In  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:29.029
+[DONE]   | Clicking on Sign In
+
+
+===================================================================================================
+
+Step:4  |  Object:Email Address  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:30.030
+[DONE]   | Clicking on Email Address
+
+
+===================================================================================================
+
+Step:5  |  Object:Email Address  |  Action:Set  |  Input: @tushar  |  Condition:  | @31-Jul-2025 17:09:30.030
+[DONE]   | Entered Text 'tushar' on 'Email Address'
+
+
+===================================================================================================
+
+Step:6  |  Object:passwd  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:30.030
+[DONE]   | Clicking on passwd
+
+
+===================================================================================================
+
+Step:7  |  Object:passwd  |  Action:setEncrypted  |  Input: @GeQJdpWofpc51WCfSEsKJw== Enc  |  Condition:  | @31-Jul-2025 17:09:31.031
+[DONE]   | Entered Encrypted Text GeQJdpWofpc51WCfSEsKJw== on passwd
+
+
+===================================================================================================
+
+Step:8  |  Object:remember  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:31.031
+[DONE]   | Clicking on remember
+
+
+===================================================================================================
+
+Step:9  |  Object:Submit  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:31.031
+[DONE]   | Clicking on Submit
+
+
+===================================================================================================
+
+Step:10  |  Object:Enter Captcha  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:31.031
+[FAIL]   | Driver Chrome Closed / Could not be reached
+
+---------------------------------------------------
+Testcase Name        : TestScenario2:TestCase2
+Executed Steps       : 10
+Passed Steps         : 9
+Failed Steps         : 1
+Time Taken           : 00:00:21
+---------------------------------------------------
+

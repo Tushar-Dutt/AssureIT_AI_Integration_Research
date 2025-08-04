@@ -1,0 +1,53 @@
+Run Information
+========================
+newvision.intelligent.test.scripter.engine :  1.0
+java.runtime.name                          :  OpenJDK Runtime Environment
+java.version                               :  21.0.8
+java.home                                  :  /usr/lib/jvm/java-21-openjdk-amd64
+os.name                                    :  Linux
+os.arch                                    :  amd64
+os.version                                 :  6.8.0-65-generic
+file.encoding                              :  UTF-8
+========================
+Run Started on Thu Jul 31 17:04:04 IST 2025
+
+Scenario         :  [TestScenario2]
+TestCase         :  [TestCase1]
+Browser          :  [Chrome]
+Browser Version  :  [Default]
+Platform         :  [Any]
+----------------------------------------------------------
+Initializing Report
+Running Iteration :  [Single]
+
+===================================================================================================
+
+Step:1  |  Object:Browser  |  Action:Open  |  Input: @https://www.yahoo.com/  |  Condition:  | @31-Jul-2025 17:04:21.021
+[DONE]   | Opened Url: https://www.yahoo.com/
+
+
+===================================================================================================
+
+Step:2  |  Object:News  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:04:53.053
+[DONE]   | Clicking on News
+
+
+===================================================================================================
+
+Step:3  |  Object:Finance  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:04:57.057
+[DONE]   | Clicking on Finance
+
+
+===================================================================================================
+
+Step:4  |  Object:Finance  |  Action:assertElementPresent  |  Input:   |  Condition:  | @31-Jul-2025 17:04:58.058
+[PASS]   | Element [Finance] is Present
+
+---------------------------------------------------
+Testcase Name        : TestScenario2:TestCase1
+Executed Steps       : 4
+Passed Steps         : 4
+Failed Steps         : 0
+Time Taken           : 00:01:12
+---------------------------------------------------
+

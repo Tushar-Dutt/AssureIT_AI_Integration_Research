@@ -1,0 +1,8 @@
+flask
+langchain
+chromadb
+openai
+tiktoken
+markdown
+python-dotenv
+

@@ -1,0 +1,71 @@
+Run Information
+========================
+newvision.intelligent.test.scripter.engine :  1.0
+java.runtime.name                          :  OpenJDK Runtime Environment
+java.version                               :  21.0.8
+java.home                                  :  /usr/lib/jvm/java-21-openjdk-amd64
+os.name                                    :  Linux
+os.arch                                    :  amd64
+os.version                                 :  6.8.0-65-generic
+file.encoding                              :  UTF-8
+========================
+Run Started on Thu Jul 31 17:04:04 IST 2025
+
+Scenario         :  [TestScenario1]
+TestCase         :  [TestCase1]
+Browser          :  [Chrome]
+Browser Version  :  [Default]
+Platform         :  [Any]
+----------------------------------------------------------
+Initializing Report
+Running Iteration :  [Single]
+
+===================================================================================================
+
+Step:1  |  Object:Browser  |  Action:Open  |  Input: @https://www.google.com/  |  Condition:  | @31-Jul-2025 17:04:08.008
+[DONE]   | Opened Url: https://www.google.com/
+
+
+===================================================================================================
+
+Step:2  |  Object:Store  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:04:15.015
+[DONE]   | Clicking on Store
+
+
+===================================================================================================
+
+Step:3  |  Object:or enter email address  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:04:16.016
+[DONE]   | Clicking on or enter email address
+
+
+===================================================================================================
+
+Step:4  |  Object:Email address  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:04:17.017
+[DONE]   | Clicking on Email address
+
+
+===================================================================================================
+
+Step:5  |  Object:Email address  |  Action:Set  |  Input: @tushardutt.srivastava@gmail.com  |  Condition:  | @31-Jul-2025 17:04:18.018
+[DONE]   | Entered Text 'tushardutt.srivastava@gmail.com' on 'Email address'
+
+
+===================================================================================================
+
+Step:6  |  Object:Submit  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:04:19.019
+[DONE]   | Clicking on Submit
+
+
+===================================================================================================
+
+Step:7  |  Object:Buy  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:04:22.022
+[DONE]   | Clicking on Buy
+
+---------------------------------------------------
+Testcase Name        : TestScenario1:TestCase1
+Executed Steps       : 7
+Passed Steps         : 7
+Failed Steps         : 0
+Time Taken           : 00:00:18
+---------------------------------------------------
+

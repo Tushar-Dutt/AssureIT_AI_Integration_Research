@@ -1,0 +1,1 @@
+var reportName="NewRelease:NewTestSet";var dataSet=[{"PassTC":"2","FailTC":"2","ReportPath":"31-Jul-2025 17-04-04/summary.html","ExecTC":"4","ExecutionDate":"31-Jul-2025 17-04-04","ExecTime":"00:03:05"},{"PassTC":"2","FailTC":"2","ReportPath":"31-Jul-2025 17-09-10/summary.html","ExecTC":"4","ExecutionDate":"31-Jul-2025 17-09-10","ExecTime":"00:03:19"}]

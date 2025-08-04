@@ -1,0 +1,77 @@
+Run Information
+========================
+newvision.intelligent.test.scripter.engine :  1.0
+java.runtime.name                          :  OpenJDK Runtime Environment
+java.version                               :  21.0.8
+java.home                                  :  /usr/lib/jvm/java-21-openjdk-amd64
+os.name                                    :  Linux
+os.arch                                    :  amd64
+os.version                                 :  6.8.0-65-generic
+file.encoding                              :  UTF-8
+========================
+Run Started on Thu Jul 31 17:09:10 IST 2025
+
+Scenario         :  [TestScenario1]
+TestCase         :  [TestCase2]
+Browser          :  [Chrome]
+Browser Version  :  [Default]
+Platform         :  [Any]
+----------------------------------------------------------
+Initializing Report
+Running Iteration :  [Single]
+
+===================================================================================================
+
+Step:1  |  Object:Browser  |  Action:Open  |  Input: @https://www.facebook.com/  |  Condition:  | @31-Jul-2025 17:09:14.014
+[DONE]   | Opened Url: https://www.facebook.com/
+
+
+===================================================================================================
+
+Step:2  |  Object:Email address or phone number  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:15.015
+[DONE]   | Clicking on Email address or phone number
+
+
+===================================================================================================
+
+Step:3  |  Object:Email address or phone number  |  Action:Set  |  Input: @tushar2rythm@ymail.com  |  Condition:  | @31-Jul-2025 17:09:16.016
+[DONE]   | Entered Text 'tushar2rythm@ymail.com' on 'Email address or phone number'
+
+
+===================================================================================================
+
+Step:4  |  Object:Password  |  Action:setEncrypted  |  Input: @v3kLFwCq+h84TXrxBy/a5J5wnqVx3Ld+hNzswYUYAMg= Enc  |  Condition:  | @31-Jul-2025 17:09:17.017
+[DONE]   | Entered Encrypted Text v3kLFwCq+h84TXrxBy/a5J5wnqVx3Ld+hNzswYUYAMg= on Password
+
+
+===================================================================================================
+
+Step:5  |  Object:Log in  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:09:18.018
+[DONE]   | Clicking on Log in
+
+
+===================================================================================================
+
+Step:6  |  Object:Password  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:10:34.034
+[FAIL]   | Seems Like the Element [Password] is Not Present/Found in the page Try Adding wait or heal it
+
+
+===================================================================================================
+
+Step:7  |  Object:Password  |  Action:setEncrypted  |  Input: @ahpR1R/Kmee4K3qBSzmIXU/SZwMV0Cy+L4ua2BnxQWQ= Enc  |  Condition:  | @31-Jul-2025 17:11:15.015
+[DONE]   | Entered Encrypted Text ahpR1R/Kmee4K3qBSzmIXU/SZwMV0Cy+L4ua2BnxQWQ= on Password
+
+
+===================================================================================================
+
+Step:8  |  Object:Log in  |  Action:Click  |  Input:   |  Condition:  | @31-Jul-2025 17:11:15.015
+[DONE]   | Clicking on Log in
+
+---------------------------------------------------
+Testcase Name        : TestScenario1:TestCase2
+Executed Steps       : 8
+Passed Steps         : 7
+Failed Steps         : 1
+Time Taken           : 00:02:05
+---------------------------------------------------
+

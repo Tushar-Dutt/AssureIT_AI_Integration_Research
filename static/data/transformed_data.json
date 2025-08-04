@@ -1,0 +1,48 @@
+{
+  "EXECUTIONS": [
+    {
+      "tests": [
+        {
+          "name": "TC01_Registration_Via_API_do_UILogin",
+          "status": "fail",
+          "error": "Driver Chrome Closed / Could not be reached"
+        },
+        {
+          "name": "NewTestCase",
+          "status": "pass",
+          "error": null
+        },
+        {
+          "name": "Naviagation Url",
+          "status": "fail",
+          "error": null
+        },
+        {
+          "name": "TC_01_Search_Apple_iPhone XR&Verify_its_cost",
+          "status": "fail",
+          "error": "scenario [UI_Test_Cases] not found"
+        }
+      ]
+    },
+    {
+      "tests": [
+        {
+          "name": "TC01_Registration_Via_API_do_UILogin",
+          "status": "pass",
+          "error": null
+        },
+        {
+          "name": "NewTestCase",
+          "status": "fail",
+          "error": "Timeout error"
+        },
+        {
+          "name": "TC_01_Search_Apple_iPhone XR&Verify_its_cost",
+          "status": "fail",
+          "error": null
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "31-Jul-2025 17-04-04",
+    "total": 29,
+    "passed": 26,
+    "failed": 3,
+    "skipped": 0,
+    "duration": "0:03:06.006000"
+  },
+  {
+    "timestamp": "31-Jul-2025 17-09-10",
+    "total": 29,
+    "passed": 27,
+    "failed": 2,
+    "skipped": 0,
+    "duration": "0:03:20.020000"
+  },
+  {
+    "timestamp": "Latest",
+    "total": 29,
+    "passed": 27,
+    "failed": 2,
+    "skipped": 0,
+    "duration": "0:03:20.020000"
+  }
+]
